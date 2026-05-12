@@ -1,0 +1,6 @@
+# For yml
+
+spring:
+  profiles:
+    active: prod
+

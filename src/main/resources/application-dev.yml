@@ -1,0 +1,12 @@
+
+# For Dev Profile
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    url: jdbc:mysql://localhost:3306/Campusx
+    dbcp2:
+      min-idle: 10
+      max-total: 100
+    type: org.apache.commons.dbcp2.BasicDataSource
+    password: Shoiab@123

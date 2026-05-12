@@ -1,0 +1,14 @@
+# For prod profile
+
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    url: jdbc:mysql://localhost:3306/Campusx
+    type: com.zaxxer.hikari.HikariDataSource
+    password: Shoiab@123
+c3p0:
+  max-total: 100
+  min-idle: 10
+sprin#: DataSource fro MYSQL
